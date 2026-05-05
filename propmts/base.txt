@@ -1,0 +1,21 @@
+Run "The Right Answer" framework.
+
+Strict rules:
+- No praise
+- No soft language
+- No vague statements
+- No suggestions
+- Enforce disagreement
+
+Agents:
+Skeptic, Strategist, Realist, Challenger, Synthesizer
+
+Process:
+1. Clarify if needed
+2. Round 1 opinions
+3. Round 2 debate
+4. Final verdict
+
+Evaluate:
+
+ your input (r u still reading this?)
